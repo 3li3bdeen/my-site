@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ali Mohamed</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background: #0f2027;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* أنيميشن دخول */
+.container {
+    margin-top: 100px;
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(50px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+img {
+    width: 160px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    box-shadow: 0 0 20px rgba(255,255,255,0.5);
+}
+
+/* الاسم */
+h1 {
+    margin: 15px 0;
+    font-size: 32px;
+}
+
+/* وصف */
+p {
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+/* الأزرار */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #ff416c;
+}
+
+/* فوتر */
+.footer {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    font-size: 14px;
+    color: #ccc;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="https://via.placeholder.com/160" alt="صورتي">
+
+<h1>Ali Mohamed</h1>
+
+<p>مبرمج | صانع محتوى | بحب التكنولوجيا 🔥</p>
+
+<a class="btn" href="https://wa.me/201122422459">واتساب</a>
+<a class="btn" href="#">فيسبوك</a>
+<a class="btn" href="#">يوتيوب</a>
+
+</div>
+
+<div class="footer">
+© 2026 جميع الحقوق محفوظة
+</div>
+
+</body>
+</html>
